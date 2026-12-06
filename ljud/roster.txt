@@ -1,0 +1,14 @@
+# Hoppa bock — repliker, en per rad. Ordningen ger id: hoppabock-01, -02 ...
+Hej! Nu hoppar vi bock!
+Sätt händerna på ryggen!
+Dra upp och släpp!
+Oj! Nästan. En gång till!
+Högre! Dra högre upp!
+Ett hopp!
+Två hopp!
+Tre hopp!
+Fyra hopp!
+Bocken reser sig!
+Nu är bocken hög!
+Fest! Du klarade alla!
+Nu springer vi igen!

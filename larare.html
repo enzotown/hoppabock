@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lärarsida — Hoppa bock</title>
+<style>
+  :root { --lud: #fffdf6; --bla: #2f6b7a; --gron: #3f8a5c; --text: #2c2a26; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 18px 60px; background: #eef7e6; color: var(--text);
+    font: 17px/1.6 ui-rounded, "Trebuchet MS", system-ui, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; background: var(--lud); border-radius: 18px; padding: 26px 24px 30px;
+         box-shadow: 0 8px 26px rgb(60 80 40 / 12%); }
+  h1 { font-size: 30px; margin: 0 0 4px; color: #6a4a26; }
+  .under { color: #7b7364; margin: 0 0 22px; font-size: 15px; }
+  h2 { font-size: 20px; margin: 26px 0 8px; color: var(--bla); }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--gron); }
+  .ruta { background: #f2f8ec; border-radius: 12px; padding: 12px 16px; margin: 14px 0; }
+  .tillbaka { display: inline-block; margin-top: 26px; background: var(--gron); color: #fff;
+              text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 700; }
+  .liten { font-size: 14px; color: #7b7364; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hoppa bock</h1>
+  <p class="under">Lärarsida · svensk traditionell lek för barn 4–7 år · version 1, 2026-12-06</p>
+
+  <h2>Så spelar man</h2>
+  <ul>
+    <li><b>Håll fingret</b> på skärmen — då springer Kotten fram till bocken.</li>
+    <li><b>Tryck på bockens rygg</b> — då sätter hon händerna där. En handflata visar var.</li>
+    <li><b>Dra fingret uppåt och släpp</b> — ju högre drag, desto högre hopp. En grön båge betyder
+        att hon kommer över, en vit att hon inte gör det.</li>
+    <li>Fyra hopp, sedan fest. Bocken reser sig lite för varje gång.</li>
+  </ul>
+  <div class="ruta">Det finns inget game over och inga minuspoäng. Ett för lågt hopp ger en vänlig
+  studs och en ny chans; efter två bommar blir hjälpen tydligare (en pil visar hur högt det behövs).</div>
+
+  <h2>Det här tränas</h2>
+  <ul>
+    <li><b>Rörelsesekvens i rätt ordning:</b> springa → sätta händerna → ta sats → landa. Leken har
+        samma ordning som den riktiga bocken, och appen kräver den ordningen.</li>
+    <li><b>Dosera en rörelse:</b> barnet lär sig koppla hur långt fingret dras till hur högt det
+        hoppas — samma sak som att ta sats med lagom kraft i verkligheten.</li>
+    <li><b>Läsa av en bana i förväg:</b> den prickade bågen och den ljusare mål­bågen gör det möjligt
+        att tänka efter innan man släpper.</li>
+    <li><b>Rumsuppfattning:</b> över/under, höjd, och att landa på andra sidan.</li>
+  </ul>
+
+  <h2>Koppling till Lgr22</h2>
+  <ul>
+    <li>Idrott och hälsa, <i>rörelseförmåga</i>: «Rörelseförmåga och hur den kan utvecklas genom
+        lek, spel och idrott» (IDH.1–3.2.1).</li>
+    <li>Idrott och hälsa, <i>lekar och spel</i>: «Lekar och spel… samt hur regler och
+        samarbete fungerar» (IDH.1–3.1.1).</li>
+    <li>Bild av tradition: leken finns belagd i svenska källor från 1784 (SAOB) och i europeisk
+        bildtradition från 1500-talet — den kan användas i samtal om hur barn lekt förr.</li>
+  </ul>
+
+  <h2>Om leken</h2>
+  <p>Hoppa bock (eng. <i>leapfrog</i>) går ut på att en kamrat står framåtböjd med händerna på knäna
+  och att nästa barn tar sats, sätter händerna på kamratens rygg och hoppar grensle över. Sedan
+  ställer sig den som hoppat framåtböjd en bit framför, och leken fortsätter i en lång rad. Den
+  beskrivs i svenska insamlingar (Isof, «Lekar från Gammalsvenskby»), i Klätterförbundets
+  övningsbank och i Opie &amp; Opie, <i>Children's Games in Street and Playground</i> (1969).
+  Den syns på Brueghels <i>Children's Games</i> (1560) och nämns hos Shakespeare.</p>
+  <p class="liten">I appen är bocken en get, inte ett barn: det gör leken tydlig för de yngsta och
+  undviker att någon tror att man hoppar på en kompis. Prata gärna om att man i verkligheten hoppar
+  över en kamrat som står stadigt med händerna på knäna — och att man frågar först.</p>
+
+  <h2>Tillgänglighet och teknik</h2>
+  <ul>
+    <li>Fungerar med finger och mus; stora träffytor (handflatan och springytan är minst 90 px).</li>
+    <li>All text finns också som <b>inspelad röst</b> — ingen talsyntes används, inga repliker kräver
+        läsning. Ljudet styrs med enhetens volym.</li>
+    <li>Fungerar offline efter första besöket (service worker). Ingen inloggning, inga annonser,
+        ingen spårning, inget sparas om barnet.</li>
+    <li>Testad i landskap och porträtt på iPad-storlek samt i mindre fönster.</li>
+  </ul>
+
+  <h2>AI-deklaration</h2>
+  <p>Appens kod, grafik och repliker är gjorda av en AI-agent på uppdrag av Skolappar. Innehållet är
+  granskat av en vuxen innan publicering. Inget skickas till en AI när appen används: ingen
+  textgenerering, ingen röstsyntes och ingen data lämnar enheten.</p>
+
+  <h2>Källor</h2>
+  <ul>
+    <li>Svenska Wikipedia, «Hoppa bock».</li>
+    <li>Svenska Akademiens ordbok (SAOB), artikeln <i>bock</i> — citat från 1784.</li>
+    <li>Institutet för språk och folkminnen (Isof), «Lekar från Gammalsvenskby».</li>
+    <li>Svenska Klätterförbundet, övningsbanken (uppvärmningslek «hoppa bock»).</li>
+    <li>Opie, I. &amp; Opie, P., <i>Children's Games in Street and Playground</i>, 1969.</li>
+    <li>Brueghel d.ä., <i>Children's Games</i>, 1560.</li>
+  </ul>
+
+  <a class="tillbaka" href="index.html">← Tillbaka till spelet</a>
+</main>
+</body>
+</html>
